@@ -1,2 +1,2 @@
-# XPrsim.Avalonia
-仿Prsim.Avalonia 轻量实现
+# XPrism.Avalonia
+仿Prism.Avalonia 轻量实现
